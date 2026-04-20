@@ -1,0 +1,44 @@
+{
+  "Accounts": [
+    {
+      "Id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+      "AccountNumber": "100001",
+      "OwnerName": "Juan P\u00E9rez",
+      "Balance": 5000.00,
+      "Currency": "USD",
+      "Status": "Active",
+      "CreatedAt": "2026-01-01T00:00:00Z",
+      "UpdatedAt": null
+    },
+    {
+      "Id": "b2c3d4e5-f6a7-8901-bcde-f12345678901",
+      "AccountNumber": "100002",
+      "OwnerName": "Mar\u00EDa Garc\u00EDa",
+      "Balance": 2500.50,
+      "Currency": "EUR",
+      "Status": "Active",
+      "CreatedAt": "2026-01-15T00:00:00Z",
+      "UpdatedAt": null
+    },
+    {
+      "Id": "c3d4e5f6-a7b8-9012-cdef-123456789012",
+      "AccountNumber": "100003",
+      "OwnerName": "Carlos L\u00F3pez",
+      "Balance": 10000.00,
+      "Currency": "USD",
+      "Status": "Active",
+      "CreatedAt": "2026-02-01T00:00:00Z",
+      "UpdatedAt": null
+    },
+    {
+      "Id": "90cd8ea3-5fc8-4bae-a00b-c92c5167cae3",
+      "AccountNumber": "663786",
+      "OwnerName": "Edison Ramirez",
+      "Balance": 750,
+      "Currency": "USD",
+      "Status": "Active",
+      "CreatedAt": "2026-03-19T20:27:23.4497247Z",
+      "UpdatedAt": "2026-03-19T20:29:49.0010911Z"
+    }
+  ]
+}

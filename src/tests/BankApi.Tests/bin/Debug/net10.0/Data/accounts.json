@@ -1,0 +1,634 @@
+{
+  "Accounts": [
+    {
+      "Id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+      "AccountNumber": "100001",
+      "OwnerName": "Juan P\u00E9rez",
+      "Balance": 5000.00,
+      "Currency": "USD",
+      "Status": "Active",
+      "CreatedAt": "2026-01-01T00:00:00Z",
+      "UpdatedAt": null
+    },
+    {
+      "Id": "b2c3d4e5-f6a7-8901-bcde-f12345678901",
+      "AccountNumber": "100002",
+      "OwnerName": "Mar\u00EDa Garc\u00EDa",
+      "Balance": 2500.50,
+      "Currency": "EUR",
+      "Status": "Active",
+      "CreatedAt": "2026-01-15T00:00:00Z",
+      "UpdatedAt": null
+    },
+    {
+      "Id": "c3d4e5f6-a7b8-9012-cdef-123456789012",
+      "AccountNumber": "100003",
+      "OwnerName": "Carlos L\u00F3pez",
+      "Balance": 10000.00,
+      "Currency": "USD",
+      "Status": "Active",
+      "CreatedAt": "2026-02-01T00:00:00Z",
+      "UpdatedAt": null
+    },
+    {
+      "Id": "18692dfb-1643-4c8f-98f1-e590f17ee3ee",
+      "AccountNumber": "831617",
+      "OwnerName": "Audit Test",
+      "Balance": 0,
+      "Currency": "USD",
+      "Status": "Active",
+      "CreatedAt": "2026-03-19T20:23:44.7798239Z",
+      "UpdatedAt": null
+    },
+    {
+      "Id": "d0629726-6e54-4a9b-9272-6088fb45a7fc",
+      "AccountNumber": "268992",
+      "OwnerName": "Test User",
+      "Balance": 0,
+      "Currency": "USD",
+      "Status": "Active",
+      "CreatedAt": "2026-03-19T20:23:44.8827977Z",
+      "UpdatedAt": null
+    },
+    {
+      "Id": "1da2476a-f2ab-4d9e-a0f1-f7609ec05505",
+      "AccountNumber": "226454",
+      "OwnerName": "Test User",
+      "Balance": 150,
+      "Currency": "USD",
+      "Status": "Active",
+      "CreatedAt": "2026-03-19T20:23:44.9244858Z",
+      "UpdatedAt": "2026-03-19T20:23:44.943282Z"
+    },
+    {
+      "Id": "106aef52-9e6d-4caf-8a74-1c000d0bdb5c",
+      "AccountNumber": "441214",
+      "OwnerName": "Test User",
+      "Balance": 100.50,
+      "Currency": "USD",
+      "Status": "Active",
+      "CreatedAt": "2026-03-19T20:23:44.961711Z",
+      "UpdatedAt": "2026-03-19T20:23:44.9672524Z"
+    },
+    {
+      "Id": "4b62ccb0-06f0-4de0-b7f4-6fb969825354",
+      "AccountNumber": "737798",
+      "OwnerName": "Test User",
+      "Balance": 0,
+      "Currency": "USD",
+      "Status": "Active",
+      "CreatedAt": "2026-03-19T20:23:44.9813267Z",
+      "UpdatedAt": null
+    },
+    {
+      "Id": "fc66af41-2426-4b73-9eb2-4ce91a1bc944",
+      "AccountNumber": "124355",
+      "OwnerName": "Jane Doe",
+      "Balance": 0,
+      "Currency": "EUR",
+      "Status": "Active",
+      "CreatedAt": "2026-03-19T20:23:44.9977455Z",
+      "UpdatedAt": null
+    },
+    {
+      "Id": "04e7b879-017e-4ef0-8ab6-6fee36493d18",
+      "AccountNumber": "339321",
+      "OwnerName": "Robert Smith",
+      "Balance": 0,
+      "Currency": "USD",
+      "Status": "Inactive",
+      "CreatedAt": "2026-03-19T20:23:45.0109224Z",
+      "UpdatedAt": "2026-03-19T20:23:45.0349701Z"
+    },
+    {
+      "Id": "27c4db62-3ddd-423b-8d46-261024cd9ef0",
+      "AccountNumber": "309905",
+      "OwnerName": "Sender",
+      "Balance": 350,
+      "Currency": "USD",
+      "Status": "Active",
+      "CreatedAt": "2026-03-19T20:23:45.0399974Z",
+      "UpdatedAt": "2026-03-19T20:23:45.1061894Z"
+    },
+    {
+      "Id": "01061a72-6c00-4469-92f5-ac92ae59251f",
+      "AccountNumber": "699147",
+      "OwnerName": "Receiver",
+      "Balance": 150,
+      "Currency": "USD",
+      "Status": "Active",
+      "CreatedAt": "2026-03-19T20:23:45.0554666Z",
+      "UpdatedAt": "2026-03-19T20:23:45.1071569Z"
+    },
+    {
+      "Id": "1086624e-d98a-4d9e-b693-b40378931f73",
+      "AccountNumber": "154984",
+      "OwnerName": "Test User",
+      "Balance": 0,
+      "Currency": "USD",
+      "Status": "Active",
+      "CreatedAt": "2026-03-19T20:23:45.1177076Z",
+      "UpdatedAt": null
+    },
+    {
+      "Id": "9eb23a8f-e5ff-48c8-82e8-e036ae9302bc",
+      "AccountNumber": "625459",
+      "OwnerName": "Updated Name",
+      "Balance": 0,
+      "Currency": "USD",
+      "Status": "Active",
+      "CreatedAt": "2026-03-19T20:23:45.1375794Z",
+      "UpdatedAt": "2026-03-19T20:23:45.1406617Z"
+    },
+    {
+      "Id": "58de5436-34bd-4868-8c10-2a23ec8d3012",
+      "AccountNumber": "991378",
+      "OwnerName": "Sender",
+      "Balance": 0,
+      "Currency": "USD",
+      "Status": "Active",
+      "CreatedAt": "2026-03-19T20:23:45.1545996Z",
+      "UpdatedAt": null
+    },
+    {
+      "Id": "6be0cabb-00e7-4de1-8f77-d34ed2262556",
+      "AccountNumber": "990638",
+      "OwnerName": "Receiver",
+      "Balance": 0,
+      "Currency": "USD",
+      "Status": "Active",
+      "CreatedAt": "2026-03-19T20:23:45.1675709Z",
+      "UpdatedAt": null
+    },
+    {
+      "Id": "3e362a39-bd90-43d3-b188-306e26880b74",
+      "AccountNumber": "818602",
+      "OwnerName": "Audit Test",
+      "Balance": 0,
+      "Currency": "USD",
+      "Status": "Active",
+      "CreatedAt": "2026-03-19T20:24:08.3697908Z",
+      "UpdatedAt": null
+    },
+    {
+      "Id": "9347cfd0-6163-43f1-b6d1-67106074ec0e",
+      "AccountNumber": "666947",
+      "OwnerName": "Test User",
+      "Balance": 0,
+      "Currency": "USD",
+      "Status": "Active",
+      "CreatedAt": "2026-03-19T20:24:08.4517303Z",
+      "UpdatedAt": null
+    },
+    {
+      "Id": "52621c88-88ca-4596-a624-c2649aae3dee",
+      "AccountNumber": "797345",
+      "OwnerName": "Test User",
+      "Balance": 150,
+      "Currency": "USD",
+      "Status": "Active",
+      "CreatedAt": "2026-03-19T20:24:08.4801514Z",
+      "UpdatedAt": "2026-03-19T20:24:08.4949918Z"
+    },
+    {
+      "Id": "4ae038ac-c2dc-4f1b-a53f-ccd5674dd2d4",
+      "AccountNumber": "930090",
+      "OwnerName": "Test User",
+      "Balance": 100.50,
+      "Currency": "USD",
+      "Status": "Active",
+      "CreatedAt": "2026-03-19T20:24:08.511295Z",
+      "UpdatedAt": "2026-03-19T20:24:08.518315Z"
+    },
+    {
+      "Id": "b17ccb02-286b-4fca-a325-cfb657369b1d",
+      "AccountNumber": "961713",
+      "OwnerName": "Test User",
+      "Balance": 0,
+      "Currency": "USD",
+      "Status": "Active",
+      "CreatedAt": "2026-03-19T20:24:08.5354829Z",
+      "UpdatedAt": null
+    },
+    {
+      "Id": "55b0d1e1-4186-4738-b235-ae8f5af40521",
+      "AccountNumber": "919545",
+      "OwnerName": "Jane Doe",
+      "Balance": 0,
+      "Currency": "EUR",
+      "Status": "Active",
+      "CreatedAt": "2026-03-19T20:24:08.5493219Z",
+      "UpdatedAt": null
+    },
+    {
+      "Id": "92515bcf-0dfd-40d7-b610-082d83168ccc",
+      "AccountNumber": "901059",
+      "OwnerName": "Robert Smith",
+      "Balance": 0,
+      "Currency": "USD",
+      "Status": "Inactive",
+      "CreatedAt": "2026-03-19T20:24:08.5668766Z",
+      "UpdatedAt": "2026-03-19T20:24:08.5866569Z"
+    },
+    {
+      "Id": "980e6010-e2cd-4a36-a5e3-5f409e5f7dbe",
+      "AccountNumber": "889601",
+      "OwnerName": "Sender",
+      "Balance": 350,
+      "Currency": "USD",
+      "Status": "Active",
+      "CreatedAt": "2026-03-19T20:24:08.5912378Z",
+      "UpdatedAt": "2026-03-19T20:24:08.6304699Z"
+    },
+    {
+      "Id": "3c0edd2a-ab93-4207-b665-5b8b27d47efb",
+      "AccountNumber": "209276",
+      "OwnerName": "Receiver",
+      "Balance": 150,
+      "Currency": "USD",
+      "Status": "Active",
+      "CreatedAt": "2026-03-19T20:24:08.6026434Z",
+      "UpdatedAt": "2026-03-19T20:24:08.6311935Z"
+    },
+    {
+      "Id": "a0cfaec2-d4bf-4f11-ad0e-7b6dfd4b33b0",
+      "AccountNumber": "830295",
+      "OwnerName": "Test User",
+      "Balance": 0,
+      "Currency": "USD",
+      "Status": "Active",
+      "CreatedAt": "2026-03-19T20:24:08.6377532Z",
+      "UpdatedAt": null
+    },
+    {
+      "Id": "1284cff6-2160-4878-9e4d-a3a9451923e5",
+      "AccountNumber": "386694",
+      "OwnerName": "Updated Name",
+      "Balance": 0,
+      "Currency": "USD",
+      "Status": "Active",
+      "CreatedAt": "2026-03-19T20:24:08.6521738Z",
+      "UpdatedAt": "2026-03-19T20:24:08.6556809Z"
+    },
+    {
+      "Id": "fca6592d-952d-4ff2-b133-6468984ca7eb",
+      "AccountNumber": "465053",
+      "OwnerName": "Sender",
+      "Balance": 0,
+      "Currency": "USD",
+      "Status": "Active",
+      "CreatedAt": "2026-03-19T20:24:08.6669653Z",
+      "UpdatedAt": null
+    },
+    {
+      "Id": "d783cac3-a612-4278-9044-a365e91ee5a6",
+      "AccountNumber": "722972",
+      "OwnerName": "Receiver",
+      "Balance": 0,
+      "Currency": "USD",
+      "Status": "Active",
+      "CreatedAt": "2026-03-19T20:24:08.6763208Z",
+      "UpdatedAt": null
+    },
+    {
+      "Id": "b03a2dec-3730-42e3-ae24-a4d746f0b5d1",
+      "AccountNumber": "848530",
+      "OwnerName": "Audit Test",
+      "Balance": 0,
+      "Currency": "USD",
+      "Status": "Active",
+      "CreatedAt": "2026-03-19T20:24:37.3226766Z",
+      "UpdatedAt": null
+    },
+    {
+      "Id": "7acfbe82-5bae-4558-8bc9-84bf791d2063",
+      "AccountNumber": "663540",
+      "OwnerName": "Test User",
+      "Balance": 0,
+      "Currency": "USD",
+      "Status": "Active",
+      "CreatedAt": "2026-03-19T20:24:37.424087Z",
+      "UpdatedAt": null
+    },
+    {
+      "Id": "4d16ed87-0951-4d4d-8823-ec340aabd0d5",
+      "AccountNumber": "859541",
+      "OwnerName": "Test User",
+      "Balance": 150,
+      "Currency": "USD",
+      "Status": "Active",
+      "CreatedAt": "2026-03-19T20:24:37.4551447Z",
+      "UpdatedAt": "2026-03-19T20:24:37.4780593Z"
+    },
+    {
+      "Id": "e5d1fba9-c51f-49c2-b238-a4030986fcca",
+      "AccountNumber": "628989",
+      "OwnerName": "Test User",
+      "Balance": 100.50,
+      "Currency": "USD",
+      "Status": "Active",
+      "CreatedAt": "2026-03-19T20:24:37.4919315Z",
+      "UpdatedAt": "2026-03-19T20:24:37.4973057Z"
+    },
+    {
+      "Id": "ebed936a-0016-46e0-bccf-126784241d29",
+      "AccountNumber": "207111",
+      "OwnerName": "Test User",
+      "Balance": 0,
+      "Currency": "USD",
+      "Status": "Active",
+      "CreatedAt": "2026-03-19T20:24:37.5090629Z",
+      "UpdatedAt": null
+    },
+    {
+      "Id": "a67d318e-87e4-422c-a6a7-ae415b667b05",
+      "AccountNumber": "406399",
+      "OwnerName": "Jane Doe",
+      "Balance": 0,
+      "Currency": "EUR",
+      "Status": "Active",
+      "CreatedAt": "2026-03-19T20:24:37.5212232Z",
+      "UpdatedAt": null
+    },
+    {
+      "Id": "cc8b0c7e-642e-41af-8d50-833dff8d59f2",
+      "AccountNumber": "796710",
+      "OwnerName": "Robert Smith",
+      "Balance": 0,
+      "Currency": "USD",
+      "Status": "Inactive",
+      "CreatedAt": "2026-03-19T20:24:37.5325711Z",
+      "UpdatedAt": "2026-03-19T20:24:37.554738Z"
+    },
+    {
+      "Id": "cda620c7-9288-4a77-a579-a0623d393b0e",
+      "AccountNumber": "949981",
+      "OwnerName": "Sender",
+      "Balance": 350,
+      "Currency": "USD",
+      "Status": "Active",
+      "CreatedAt": "2026-03-19T20:24:37.5592926Z",
+      "UpdatedAt": "2026-03-19T20:24:37.6369049Z"
+    },
+    {
+      "Id": "4bd2c171-ae13-4ea5-9af6-f1f7f7e521a6",
+      "AccountNumber": "672529",
+      "OwnerName": "Receiver",
+      "Balance": 150,
+      "Currency": "USD",
+      "Status": "Active",
+      "CreatedAt": "2026-03-19T20:24:37.573972Z",
+      "UpdatedAt": "2026-03-19T20:24:37.6411585Z"
+    },
+    {
+      "Id": "74d832dd-b2b2-4a3b-bc20-f76a8cf7048e",
+      "AccountNumber": "391673",
+      "OwnerName": "Test User",
+      "Balance": 0,
+      "Currency": "USD",
+      "Status": "Active",
+      "CreatedAt": "2026-03-19T20:24:37.6672646Z",
+      "UpdatedAt": null
+    },
+    {
+      "Id": "9d7d6386-8bd6-4ed1-831e-03c6c97bb52a",
+      "AccountNumber": "292896",
+      "OwnerName": "Updated Name",
+      "Balance": 0,
+      "Currency": "USD",
+      "Status": "Active",
+      "CreatedAt": "2026-03-19T20:24:37.7051438Z",
+      "UpdatedAt": "2026-03-19T20:24:37.7122553Z"
+    },
+    {
+      "Id": "191a625b-1393-4adc-b5eb-8cb84756fc1e",
+      "AccountNumber": "136864",
+      "OwnerName": "Sender",
+      "Balance": 0,
+      "Currency": "USD",
+      "Status": "Active",
+      "CreatedAt": "2026-03-19T20:24:37.7307046Z",
+      "UpdatedAt": null
+    },
+    {
+      "Id": "a07a0975-dc83-461f-ae6e-7a136f00c5d4",
+      "AccountNumber": "160925",
+      "OwnerName": "Receiver",
+      "Balance": 0,
+      "Currency": "USD",
+      "Status": "Active",
+      "CreatedAt": "2026-03-19T20:24:37.74672Z",
+      "UpdatedAt": null
+    },
+    {
+      "Id": "d379eceb-d7c3-48cb-b1e5-8eecdd156433",
+      "AccountNumber": "263596",
+      "OwnerName": "Audit Test",
+      "Balance": 0,
+      "Currency": "USD",
+      "Status": "Active",
+      "CreatedAt": "2026-04-20T14:51:29.1280346Z",
+      "UpdatedAt": null
+    },
+    {
+      "Id": "b4312eaf-bfdb-447f-b18c-3b064f06c95a",
+      "AccountNumber": "461041",
+      "OwnerName": "Test User",
+      "Balance": 0,
+      "Currency": "USD",
+      "Status": "Active",
+      "CreatedAt": "2026-04-20T14:51:29.2210052Z",
+      "UpdatedAt": null
+    },
+    {
+      "Id": "190dd166-dd5b-480e-9d1d-9039f14ddd69",
+      "AccountNumber": "614786",
+      "OwnerName": "Test User",
+      "Balance": 150,
+      "Currency": "USD",
+      "Status": "Active",
+      "CreatedAt": "2026-04-20T14:51:29.2553803Z",
+      "UpdatedAt": "2026-04-20T14:51:29.2731524Z"
+    },
+    {
+      "Id": "bf563ce9-74b1-4b5a-adf2-edc465374656",
+      "AccountNumber": "910216",
+      "OwnerName": "Test User",
+      "Balance": 100.50,
+      "Currency": "USD",
+      "Status": "Active",
+      "CreatedAt": "2026-04-20T14:51:29.2890105Z",
+      "UpdatedAt": "2026-04-20T14:51:29.2937264Z"
+    },
+    {
+      "Id": "e435d2b2-d474-4340-a4fb-d115d4bb2a16",
+      "AccountNumber": "489685",
+      "OwnerName": "Test User",
+      "Balance": 0,
+      "Currency": "USD",
+      "Status": "Active",
+      "CreatedAt": "2026-04-20T14:51:29.3055174Z",
+      "UpdatedAt": null
+    },
+    {
+      "Id": "55a06deb-d873-441a-b487-bcfec06d9c38",
+      "AccountNumber": "583724",
+      "OwnerName": "Jane Doe",
+      "Balance": 0,
+      "Currency": "EUR",
+      "Status": "Active",
+      "CreatedAt": "2026-04-20T14:51:29.3173884Z",
+      "UpdatedAt": null
+    },
+    {
+      "Id": "39d98c0c-39ff-4b28-8712-c4829eb629ee",
+      "AccountNumber": "722177",
+      "OwnerName": "Robert Smith",
+      "Balance": 0,
+      "Currency": "USD",
+      "Status": "Inactive",
+      "CreatedAt": "2026-04-20T14:51:29.3300787Z",
+      "UpdatedAt": "2026-04-20T14:51:29.3450189Z"
+    },
+    {
+      "Id": "46db3d2d-6cf7-46d0-aba1-7f404b04f20d",
+      "AccountNumber": "381347",
+      "OwnerName": "Sender",
+      "Balance": 350,
+      "Currency": "USD",
+      "Status": "Active",
+      "CreatedAt": "2026-04-20T14:51:29.3502699Z",
+      "UpdatedAt": "2026-04-20T14:51:29.3919018Z"
+    },
+    {
+      "Id": "4347f88d-95b2-4e9b-987d-f2a12cd10458",
+      "AccountNumber": "196753",
+      "OwnerName": "Receiver",
+      "Balance": 150,
+      "Currency": "USD",
+      "Status": "Active",
+      "CreatedAt": "2026-04-20T14:51:29.3619166Z",
+      "UpdatedAt": "2026-04-20T14:51:29.393956Z"
+    },
+    {
+      "Id": "09c5ea55-bb33-4084-bd17-7df939b272e6",
+      "AccountNumber": "861743",
+      "OwnerName": "Test User",
+      "Balance": 0,
+      "Currency": "USD",
+      "Status": "Active",
+      "CreatedAt": "2026-04-20T14:51:29.4029731Z",
+      "UpdatedAt": null
+    },
+    {
+      "Id": "290a3912-a8cd-44e2-a683-c28d072b5c9e",
+      "AccountNumber": "339390",
+      "OwnerName": "Updated Name",
+      "Balance": 0,
+      "Currency": "USD",
+      "Status": "Active",
+      "CreatedAt": "2026-04-20T14:51:29.4191557Z",
+      "UpdatedAt": "2026-04-20T14:51:29.4237357Z"
+    },
+    {
+      "Id": "5acea145-ac82-49a8-a02e-cc0a67e1aca4",
+      "AccountNumber": "311506",
+      "OwnerName": "Sender",
+      "Balance": 0,
+      "Currency": "USD",
+      "Status": "Active",
+      "CreatedAt": "2026-04-20T14:51:29.4381152Z",
+      "UpdatedAt": null
+    },
+    {
+      "Id": "249a37c6-7c43-43f9-814a-c7cc6227f5c4",
+      "AccountNumber": "789164",
+      "OwnerName": "Receiver",
+      "Balance": 0,
+      "Currency": "USD",
+      "Status": "Active",
+      "CreatedAt": "2026-04-20T14:51:29.4497663Z",
+      "UpdatedAt": null
+    },
+    {
+      "Id": "f8bbd2de-7302-490b-bda1-e5038afdc99e",
+      "AccountNumber": "825190",
+      "OwnerName": "Test User",
+      "Balance": 0,
+      "Currency": "USD",
+      "Status": "Active",
+      "CreatedAt": "2026-04-20T15:08:25.5030733Z",
+      "UpdatedAt": null
+    },
+    {
+      "Id": "800085f3-b96a-4f28-ab36-1b2d7cab18cb",
+      "AccountNumber": "598150",
+      "OwnerName": "Test User",
+      "Balance": 150,
+      "Currency": "USD",
+      "Status": "Active",
+      "CreatedAt": "2026-04-20T15:08:25.6107134Z",
+      "UpdatedAt": "2026-04-20T15:08:25.6245478Z"
+    },
+    {
+      "Id": "a6fddc57-1995-4f98-bcb6-a794b31e5c91",
+      "AccountNumber": "568368",
+      "OwnerName": "Test User",
+      "Balance": 100.50,
+      "Currency": "USD",
+      "Status": "Active",
+      "CreatedAt": "2026-04-20T15:08:25.63616Z",
+      "UpdatedAt": "2026-04-20T15:08:25.6425101Z"
+    },
+    {
+      "Id": "92292661-08d2-42f9-b293-e73d2888422a",
+      "AccountNumber": "794093",
+      "OwnerName": "Robert Smith",
+      "Balance": 0,
+      "Currency": "USD",
+      "Status": "Inactive",
+      "CreatedAt": "2026-04-20T15:08:25.6563085Z",
+      "UpdatedAt": "2026-04-20T15:08:25.6744736Z"
+    },
+    {
+      "Id": "0cbc0461-8b52-4004-8a60-afe4e502330f",
+      "AccountNumber": "231745",
+      "OwnerName": "Sender",
+      "Balance": 350,
+      "Currency": "USD",
+      "Status": "Active",
+      "CreatedAt": "2026-04-20T15:08:25.6788725Z",
+      "UpdatedAt": "2026-04-20T15:08:25.7104766Z"
+    },
+    {
+      "Id": "ccdc61af-bf6f-4c33-a179-3fa1272ff626",
+      "AccountNumber": "807268",
+      "OwnerName": "Receiver",
+      "Balance": 150,
+      "Currency": "USD",
+      "Status": "Active",
+      "CreatedAt": "2026-04-20T15:08:25.6868057Z",
+      "UpdatedAt": "2026-04-20T15:08:25.7156316Z"
+    },
+    {
+      "Id": "ee1bdbf9-b1fc-44ed-b7a0-93539f8f3160",
+      "AccountNumber": "175817",
+      "OwnerName": "Test User",
+      "Balance": 0,
+      "Currency": "USD",
+      "Status": "Active",
+      "CreatedAt": "2026-04-20T15:08:25.7263364Z",
+      "UpdatedAt": null
+    },
+    {
+      "Id": "cd36ca8d-87fc-465c-af39-673c5e7c5f45",
+      "AccountNumber": "375923",
+      "OwnerName": "Updated Name",
+      "Balance": 0,
+      "Currency": "USD",
+      "Status": "Active",
+      "CreatedAt": "2026-04-20T15:08:25.7486324Z",
+      "UpdatedAt": "2026-04-20T15:08:25.7511373Z"
+    }
+  ]
+}

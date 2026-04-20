@@ -1,0 +1,639 @@
+{
+  "openapi": "3.0.1",
+  "info": {
+    "title": "BankApi",
+    "description": "API Bancaria con operaciones de cuentas",
+    "version": "v1"
+  },
+  "paths": {
+    "/api/v1/Accounts": {
+      "get": {
+        "tags": [
+          "Accounts"
+        ],
+        "summary": "Obtiene todas las cuentas bancarias registradas.",
+        "responses": {
+          "200": {
+            "description": "Retorna la lista de cuentas."
+          }
+        }
+      },
+      "post": {
+        "tags": [
+          "Accounts"
+        ],
+        "summary": "Crea una nueva cuenta bancaria.",
+        "requestBody": {
+          "description": "Datos de la cuenta a crear.",
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CreateAccountRequest"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CreateAccountRequest"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/CreateAccountRequest"
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Cuenta creada exitosamente."
+          },
+          "400": {
+            "description": "Si los datos son inválidos.",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProblemDetails"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProblemDetails"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProblemDetails"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/Accounts/{id}": {
+      "get": {
+        "tags": [
+          "Accounts"
+        ],
+        "summary": "Obtiene una cuenta bancaria por su ID.",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "description": "ID de la cuenta a buscar.",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Retorna la cuenta solicitada."
+          },
+          "404": {
+            "description": "Si la cuenta no existe.",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProblemDetails"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProblemDetails"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProblemDetails"
+                }
+              }
+            }
+          }
+        }
+      },
+      "put": {
+        "tags": [
+          "Accounts"
+        ],
+        "summary": "Actualiza los datos de una cuenta bancaria existente.",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "description": "ID de la cuenta a actualizar.",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          }
+        ],
+        "requestBody": {
+          "description": "Datos a actualizar.",
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/UpdateAccountRequest"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/UpdateAccountRequest"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/UpdateAccountRequest"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Cuenta actualizada exitosamente."
+          },
+          "404": {
+            "description": "Si la cuenta no existe.",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProblemDetails"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProblemDetails"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProblemDetails"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/Accounts/{id}/deposit": {
+      "post": {
+        "tags": [
+          "Accounts"
+        ],
+        "summary": "Realiza un depósito en una cuenta bancaria.",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "description": "ID de la cuenta destino.",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          }
+        ],
+        "requestBody": {
+          "description": "Monto a depositar.",
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AmountRequest"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AmountRequest"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/AmountRequest"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Depósito realizado exitosamente."
+          },
+          "400": {
+            "description": "Si el monto es inválido.",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProblemDetails"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProblemDetails"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProblemDetails"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Si la cuenta no existe.",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProblemDetails"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProblemDetails"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProblemDetails"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/Accounts/{id}/withdraw": {
+      "post": {
+        "tags": [
+          "Accounts"
+        ],
+        "summary": "Realiza un retiro de una cuenta bancaria.",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "description": "ID de la cuenta origen.",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          }
+        ],
+        "requestBody": {
+          "description": "Monto a retirar.",
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AmountRequest"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AmountRequest"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/AmountRequest"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Retiro realizado exitosamente."
+          },
+          "400": {
+            "description": "Si el monto es inválido o saldo insuficiente.",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProblemDetails"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProblemDetails"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProblemDetails"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Si la cuenta no existe.",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProblemDetails"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProblemDetails"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProblemDetails"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/Accounts/transfer": {
+      "post": {
+        "tags": [
+          "Accounts"
+        ],
+        "summary": "Realiza una transferencia entre dos cuentas bancarias.",
+        "requestBody": {
+          "description": "Datos de la transferencia (cuentas origen/destino y monto).",
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/TransferRequest"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/TransferRequest"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/TransferRequest"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Transferencia realizada exitosamente."
+          },
+          "400": {
+            "description": "Si el monto es inválido o saldo insuficiente.",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProblemDetails"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProblemDetails"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProblemDetails"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Si alguna de las cuentas no existe.",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProblemDetails"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProblemDetails"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProblemDetails"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/Loans/simulate": {
+      "post": {
+        "tags": [
+          "Loans"
+        ],
+        "summary": "Simula un credito con tabla de amortizacion y costo total.",
+        "requestBody": {
+          "description": "Parametros de la simulacion.",
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/LoanSimulationRequest"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/LoanSimulationRequest"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/LoanSimulationRequest"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Simulacion generada correctamente."
+          },
+          "400": {
+            "description": "Los parametros de entrada son invalidos.",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProblemDetails"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProblemDetails"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProblemDetails"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "AmortizationMethod": {
+        "enum": [
+          1,
+          2
+        ],
+        "type": "integer",
+        "description": "Metodo de amortizacion para simulaciones de credito.",
+        "format": "int32"
+      },
+      "AmountRequest": {
+        "type": "object",
+        "properties": {
+          "amount": {
+            "type": "number",
+            "description": "Monto de la operación (debe ser mayor a cero).",
+            "format": "double"
+          }
+        },
+        "additionalProperties": false,
+        "description": "Solicitud con un monto para operaciones de depósito o retiro."
+      },
+      "CreateAccountRequest": {
+        "required": [
+          "currency",
+          "ownerName"
+        ],
+        "type": "object",
+        "properties": {
+          "ownerName": {
+            "type": "string",
+            "description": "Nombre del titular de la cuenta.",
+            "nullable": true
+          },
+          "currency": {
+            "type": "string",
+            "description": "Moneda de la cuenta (USD, EUR, etc.).",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false,
+        "description": "Solicitud para crear una nueva cuenta bancaria."
+      },
+      "LoanSimulationRequest": {
+        "type": "object",
+        "properties": {
+          "principalAmount": {
+            "type": "number",
+            "description": "Monto principal del credito.",
+            "format": "double"
+          },
+          "termValue": {
+            "type": "integer",
+            "description": "Valor numerico del plazo.",
+            "format": "int32"
+          },
+          "termUnit": {
+            "$ref": "#/components/schemas/TermUnit"
+          },
+          "nominalAnnualRate": {
+            "type": "number",
+            "description": "Tasa nominal anual en porcentaje.",
+            "format": "double",
+            "nullable": true
+          },
+          "effectiveAnnualRate": {
+            "type": "number",
+            "description": "Tasa efectiva anual en porcentaje.",
+            "format": "double",
+            "nullable": true
+          },
+          "amortizationMethod": {
+            "$ref": "#/components/schemas/AmortizationMethod"
+          },
+          "currency": {
+            "type": "string",
+            "description": "Codigo de moneda del credito.",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false,
+        "description": "Solicitud para simular un credito."
+      },
+      "ProblemDetails": {
+        "type": "object",
+        "properties": {
+          "type": {
+            "type": "string",
+            "nullable": true
+          },
+          "title": {
+            "type": "string",
+            "nullable": true
+          },
+          "status": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "detail": {
+            "type": "string",
+            "nullable": true
+          },
+          "instance": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": { }
+      },
+      "TermUnit": {
+        "enum": [
+          1,
+          2
+        ],
+        "type": "integer",
+        "description": "Unidad del plazo para la simulacion de credito.",
+        "format": "int32"
+      },
+      "TransferRequest": {
+        "type": "object",
+        "properties": {
+          "fromAccountId": {
+            "type": "string",
+            "description": "ID de la cuenta origen.",
+            "format": "uuid"
+          },
+          "toAccountId": {
+            "type": "string",
+            "description": "ID de la cuenta destino.",
+            "format": "uuid"
+          },
+          "amount": {
+            "type": "number",
+            "description": "Monto a transferir (debe ser mayor a cero).",
+            "format": "double"
+          }
+        },
+        "additionalProperties": false,
+        "description": "Solicitud para realizar una transferencia entre cuentas."
+      },
+      "UpdateAccountRequest": {
+        "type": "object",
+        "properties": {
+          "ownerName": {
+            "type": "string",
+            "description": "Nuevo nombre del titular (opcional).",
+            "nullable": true
+          },
+          "status": {
+            "type": "string",
+            "description": "Nuevo estado decuenta (opcional).",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false,
+        "description": "Solicitud para actualizar datos de una cuenta existente."
+      }
+    }
+  }
+}

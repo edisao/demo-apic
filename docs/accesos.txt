@@ -1,0 +1,29 @@
+
+API MANAGER USERS
+URL: https://manager.apps.itz-vgyvke.infra01-lb.lon04.techzone.ibm.com/
+ 
+Los usuarios son:
+ 
+angel
+edison
+patricio
+nicole
+bryan
+david
+Password: Bayteq2703
+
+
+Guía de IBM APIC
+https://ns.bayteq.com:3311/infocenter/ibm-api-connect-guide
+
+
+
+{
+  "principalAmount": 10000,
+  "termValue": 12,
+  "termUnit": 1,
+  "nominalAnnualRate": 10,
+  "amortizationMethod": 1,
+  "currency": "USD"
+}
+

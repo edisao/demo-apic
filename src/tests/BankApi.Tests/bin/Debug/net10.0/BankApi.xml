@@ -1,0 +1,457 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>BankApi</name>
+    </assembly>
+    <members>
+        <member name="T:BankApi.Controllers.AccountsController">
+            <summary>
+            Controlador para gestionar cuentas bancarias.
+            </summary>
+        </member>
+        <member name="M:BankApi.Controllers.AccountsController.GetAll">
+            <summary>
+            Obtiene todas las cuentas bancarias registradas.
+            </summary>
+            <returns>Lista de todas las cuentas.</returns>
+            <response code="200"> Retorna la lista de cuentas.</response>
+        </member>
+        <member name="M:BankApi.Controllers.AccountsController.GetById(System.Guid)">
+            <summary>
+            Obtiene una cuenta bancaria por su ID.
+            </summary>
+            <param name="id">ID de la cuenta a buscar.</param>
+            <returns>La cuenta encontrada.</returns>
+            <response code="200"> Retorna la cuenta solicitada.</response>
+            <response code="404"> Si la cuenta no existe.</response>
+        </member>
+        <member name="M:BankApi.Controllers.AccountsController.Create(BankApi.Models.CreateAccountRequest)">
+            <summary>
+            Crea una nueva cuenta bancaria.
+            </summary>
+            <param name="request">Datos de la cuenta a crear.</param>
+            <returns>La cuenta creada.</returns>
+            <response code="201"> Cuenta creada exitosamente.</response>
+            <response code="400"> Si los datos son inválidos.</response>
+        </member>
+        <member name="M:BankApi.Controllers.AccountsController.Update(System.Guid,BankApi.Models.UpdateAccountRequest)">
+            <summary>
+            Actualiza los datos de una cuenta bancaria existente.
+            </summary>
+            <param name="id">ID de la cuenta a actualizar.</param>
+            <param name="request">Datos a actualizar.</param>
+            <returns>La cuenta actualizada.</returns>
+            <response code="200"> Cuenta actualizada exitosamente.</response>
+            <response code="404"> Si la cuenta no existe.</response>
+        </member>
+        <member name="M:BankApi.Controllers.AccountsController.Deposit(System.Guid,BankApi.Models.AmountRequest)">
+            <summary>
+            Realiza un depósito en una cuenta bancaria.
+            </summary>
+            <param name="id">ID de la cuenta destino.</param>
+            <param name="request">Monto a depositar.</param>
+            <returns>Mensaje deconfirmación y nuevo saldo.</returns>
+            <response code="200"> Depósito realizado exitosamente.</response>
+            <response code="400"> Si el monto es inválido.</response>
+            <response code="404"> Si la cuenta no existe.</response>
+        </member>
+        <member name="M:BankApi.Controllers.AccountsController.Withdraw(System.Guid,BankApi.Models.AmountRequest)">
+            <summary>
+            Realiza un retiro de una cuenta bancaria.
+            </summary>
+            <param name="id">ID de la cuenta origen.</param>
+            <param name="request">Monto a retirar.</param>
+            <returns>Mensaje de confirmación y nuevo saldo.</returns>
+            <response code="200"> Retiro realizado exitosamente.</response>
+            <response code="400"> Si el monto es inválido o saldo insuficiente.</response>
+            <response code="404"> Si la cuenta no existe.</response>
+        </member>
+        <member name="M:BankApi.Controllers.AccountsController.Transfer(BankApi.Models.TransferRequest)">
+            <summary>
+            Realiza una transferencia entre dos cuentas bancarias.
+            </summary>
+            <param name="request">Datos de la transferencia (cuentas origen/destino y monto).</param>
+            <returns>Mensaje de confirmación y saldos actualizados.</returns>
+            <response code="200"> Transferencia realizada exitosamente.</response>
+            <response code="400"> Si el monto es inválido o saldo insuficiente.</response>
+            <response code="404"> Si alguna de las cuentas no existe.</response>
+        </member>
+        <member name="T:BankApi.Controllers.LoansController">
+            <summary>
+            Controlador para simulaciones de credito.
+            </summary>
+        </member>
+        <member name="M:BankApi.Controllers.LoansController.#ctor(BankApi.Services.ILoanSimulationService)">
+            <summary>
+            Controlador para simulaciones de credito.
+            </summary>
+        </member>
+        <member name="M:BankApi.Controllers.LoansController.Simulate(BankApi.Models.LoanSimulationRequest)">
+            <summary>
+            Simula un credito con tabla de amortizacion y costo total.
+            </summary>
+            <param name="request">Parametros de la simulacion.</param>
+            <returns>Estructura con datos del credito, tabla de amortizacion y costo total.</returns>
+            <response code="200">Simulacion generada correctamente.</response>
+            <response code="400">Los parametros de entrada son invalidos.</response>
+        </member>
+        <member name="T:BankApi.Models.Account">
+            <summary>
+            Modelo que representa una cuenta bancaria.
+            </summary>
+        </member>
+        <member name="P:BankApi.Models.Account.Id">
+            <summary>
+            Identificador único de la cuenta.
+            </summary>
+        </member>
+        <member name="P:BankApi.Models.Account.AccountNumber">
+            <summary>
+            Número de cuenta bancaria.
+            </summary>
+        </member>
+        <member name="P:BankApi.Models.Account.OwnerName">
+            <summary>
+            Nombre del titular de la cuenta.
+            </summary>
+        </member>
+        <member name="P:BankApi.Models.Account.Balance">
+            <summary>
+            Saldo actual de la cuenta.
+            </summary>
+        </member>
+        <member name="P:BankApi.Models.Account.Currency">
+            <summary>
+            Moneda de la cuenta (USD, EUR, etc.).
+            </summary>
+        </member>
+        <member name="P:BankApi.Models.Account.Status">
+            <summary>
+            Estado de la cuenta (Active, Inactive, Suspended).
+            </summary>
+        </member>
+        <member name="P:BankApi.Models.Account.CreatedAt">
+            <summary>
+            Fecha de creación de la cuenta.
+            </summary>
+        </member>
+        <member name="P:BankApi.Models.Account.UpdatedAt">
+            <summary>
+            Fecha de última actualización de la cuenta.
+            </summary>
+        </member>
+        <member name="T:BankApi.Models.AmountRequest">
+            <summary>
+            Solicitud con un monto para operaciones de depósito o retiro.
+            </summary>
+        </member>
+        <member name="P:BankApi.Models.AmountRequest.Amount">
+            <summary>
+            Monto de la operación (debe ser mayor a cero).
+            </summary>
+        </member>
+        <member name="T:BankApi.Models.CreateAccountRequest">
+            <summary>
+            Solicitud para crear una nueva cuenta bancaria.
+            </summary>
+        </member>
+        <member name="P:BankApi.Models.CreateAccountRequest.OwnerName">
+            <summary>
+            Nombre del titular de la cuenta.
+            </summary>
+        </member>
+        <member name="P:BankApi.Models.CreateAccountRequest.Currency">
+            <summary>
+            Moneda de la cuenta (USD, EUR, etc.).
+            </summary>
+        </member>
+        <member name="T:BankApi.Models.Enums.AmortizationMethod">
+            <summary>
+            Metodo de amortizacion para simulaciones de credito.
+            </summary>
+        </member>
+        <member name="F:BankApi.Models.Enums.AmortizationMethod.French">
+            <summary>
+            Metodo frances (cuota fija).
+            </summary>
+        </member>
+        <member name="F:BankApi.Models.Enums.AmortizationMethod.German">
+            <summary>
+            Metodo aleman (amortizacion de capital constante).
+            </summary>
+        </member>
+        <member name="T:BankApi.Models.Enums.TermUnit">
+            <summary>
+            Unidad del plazo para la simulacion de credito.
+            </summary>
+        </member>
+        <member name="F:BankApi.Models.Enums.TermUnit.Months">
+            <summary>
+            Plazo expresado en meses.
+            </summary>
+        </member>
+        <member name="F:BankApi.Models.Enums.TermUnit.Years">
+            <summary>
+            Plazo expresado en anos.
+            </summary>
+        </member>
+        <member name="T:BankApi.Models.LoanSimulationRequest">
+            <summary>
+            Solicitud para simular un credito.
+            </summary>
+        </member>
+        <member name="P:BankApi.Models.LoanSimulationRequest.PrincipalAmount">
+            <summary>
+            Monto principal del credito.
+            </summary>
+        </member>
+        <member name="P:BankApi.Models.LoanSimulationRequest.TermValue">
+            <summary>
+            Valor numerico del plazo.
+            </summary>
+        </member>
+        <member name="P:BankApi.Models.LoanSimulationRequest.TermUnit">
+            <summary>
+            Unidad del plazo (meses o anos).
+            </summary>
+        </member>
+        <member name="P:BankApi.Models.LoanSimulationRequest.NominalAnnualRate">
+            <summary>
+            Tasa nominal anual en porcentaje.
+            </summary>
+        </member>
+        <member name="P:BankApi.Models.LoanSimulationRequest.EffectiveAnnualRate">
+            <summary>
+            Tasa efectiva anual en porcentaje.
+            </summary>
+        </member>
+        <member name="P:BankApi.Models.LoanSimulationRequest.AmortizationMethod">
+            <summary>
+            Metodo de amortizacion para la simulacion.
+            </summary>
+        </member>
+        <member name="P:BankApi.Models.LoanSimulationRequest.Currency">
+            <summary>
+            Codigo de moneda del credito.
+            </summary>
+        </member>
+        <member name="T:BankApi.Models.LoanSimulationResponse">
+            <summary>
+            Respuesta de una simulacion de credito.
+            </summary>
+        </member>
+        <member name="P:BankApi.Models.LoanSimulationResponse.CreditData">
+            <summary>
+            Datos generales del credito simulado.
+            </summary>
+        </member>
+        <member name="P:BankApi.Models.LoanSimulationResponse.AmortizationTable">
+            <summary>
+            Tabla de amortizacion del credito.
+            </summary>
+        </member>
+        <member name="P:BankApi.Models.LoanSimulationResponse.TotalCost">
+            <summary>
+            Costo total del credito.
+            </summary>
+        </member>
+        <member name="T:BankApi.Models.CreditData">
+            <summary>
+            Datos generales del credito para el resumen.
+            </summary>
+        </member>
+        <member name="P:BankApi.Models.CreditData.PrincipalAmount">
+            <summary>
+            Monto principal del credito.
+            </summary>
+        </member>
+        <member name="P:BankApi.Models.CreditData.TermValue">
+            <summary>
+            Plazo original informado.
+            </summary>
+        </member>
+        <member name="P:BankApi.Models.CreditData.TermUnit">
+            <summary>
+            Unidad del plazo original informado.
+            </summary>
+        </member>
+        <member name="P:BankApi.Models.CreditData.NumberOfPayments">
+            <summary>
+            Cantidad de pagos mensuales.
+            </summary>
+        </member>
+        <member name="P:BankApi.Models.CreditData.NominalAnnualRate">
+            <summary>
+            Tasa nominal anual en porcentaje.
+            </summary>
+        </member>
+        <member name="P:BankApi.Models.CreditData.EffectiveAnnualRate">
+            <summary>
+            Tasa efectiva anual en porcentaje.
+            </summary>
+        </member>
+        <member name="P:BankApi.Models.CreditData.MonthlyRate">
+            <summary>
+            Tasa mensual en porcentaje.
+            </summary>
+        </member>
+        <member name="P:BankApi.Models.CreditData.AmortizationMethod">
+            <summary>
+            Metodo de amortizacion utilizado.
+            </summary>
+        </member>
+        <member name="P:BankApi.Models.CreditData.Currency">
+            <summary>
+            Moneda del credito.
+            </summary>
+        </member>
+        <member name="P:BankApi.Models.CreditData.SimulationDateUtc">
+            <summary>
+            Fecha UTC de la simulacion.
+            </summary>
+        </member>
+        <member name="T:BankApi.Models.AmortizationRow">
+            <summary>
+            Fila de la tabla de amortizacion.
+            </summary>
+        </member>
+        <member name="P:BankApi.Models.AmortizationRow.Period">
+            <summary>
+            Numero de periodo.
+            </summary>
+        </member>
+        <member name="P:BankApi.Models.AmortizationRow.Payment">
+            <summary>
+            Cuota total del periodo.
+            </summary>
+        </member>
+        <member name="P:BankApi.Models.AmortizationRow.InterestPayment">
+            <summary>
+            Interes pagado en el periodo.
+            </summary>
+        </member>
+        <member name="P:BankApi.Models.AmortizationRow.PrincipalPayment">
+            <summary>
+            Capital amortizado en el periodo.
+            </summary>
+        </member>
+        <member name="P:BankApi.Models.AmortizationRow.RemainingBalance">
+            <summary>
+            Saldo restante despues del pago.
+            </summary>
+        </member>
+        <member name="T:BankApi.Models.TotalCostData">
+            <summary>
+            Resumen de costo total del credito.
+            </summary>
+        </member>
+        <member name="P:BankApi.Models.TotalCostData.TotalInterest">
+            <summary>
+            Suma total de intereses pagados.
+            </summary>
+        </member>
+        <member name="P:BankApi.Models.TotalCostData.TotalPayment">
+            <summary>
+            Pago total del credito (capital + intereses).
+            </summary>
+        </member>
+        <member name="T:BankApi.Models.TransferRequest">
+            <summary>
+            Solicitud para realizar una transferencia entre cuentas.
+            </summary>
+        </member>
+        <member name="P:BankApi.Models.TransferRequest.FromAccountId">
+            <summary>
+            ID de la cuenta origen.
+            </summary>
+        </member>
+        <member name="P:BankApi.Models.TransferRequest.ToAccountId">
+            <summary>
+            ID de la cuenta destino.
+            </summary>
+        </member>
+        <member name="P:BankApi.Models.TransferRequest.Amount">
+            <summary>
+            Monto a transferir (debe ser mayor a cero).
+            </summary>
+        </member>
+        <member name="T:BankApi.Models.UpdateAccountRequest">
+            <summary>
+            Solicitud para actualizar datos de una cuenta existente.
+            </summary>
+        </member>
+        <member name="P:BankApi.Models.UpdateAccountRequest.OwnerName">
+            <summary>
+            Nuevo nombre del titular (opcional).
+            </summary>
+        </member>
+        <member name="P:BankApi.Models.UpdateAccountRequest.Status">
+            <summary>
+            Nuevo estado decuenta (opcional).
+            </summary>
+        </member>
+        <member name="T:BankApi.Repositories.IAccountRepository">
+            <summary>
+            Interfaz para el repositorio de cuentas bancarias.
+            </summary>
+        </member>
+        <member name="M:BankApi.Repositories.IAccountRepository.GetAllAsync">
+            <summary>
+            Obtiene todas las cuentas.
+            </summary>
+        </member>
+        <member name="M:BankApi.Repositories.IAccountRepository.GetByIdAsync(System.Guid)">
+            <summary>
+            Obtiene una cuenta por su ID.
+            </summary>
+            <param name="id">ID de la cuenta.</param>
+            <returns>La cuenta encontrada o null.</returns>
+        </member>
+        <member name="M:BankApi.Repositories.IAccountRepository.CreateAsync(BankApi.Models.Account)">
+            <summary>
+            Crea una nueva cuenta.
+            </summary>
+            <param name="account">Cuenta a crear.</param>
+            <returns>La cuenta creada.</returns>
+        </member>
+        <member name="M:BankApi.Repositories.IAccountRepository.UpdateAsync(System.Guid,BankApi.Models.Account)">
+            <summary>
+            Actualiza una cuenta existente.
+            </summary>
+            <param name="id">ID de la cuenta a actualizar.</param>
+            <param name="account">Cuenta con los datos actualizados.</param>
+            <returns>La cuenta actualizada o null si no existe.</returns>
+        </member>
+        <member name="M:BankApi.Repositories.IAccountRepository.SaveChangesAsync">
+            <summary>
+            Guarda los cambios en el repositorio.
+            </summary>
+        </member>
+        <member name="T:BankApi.Repositories.JsonAccountRepository">
+            <summary>
+            Repositorio de cuentas bancarias con persistencia en archivo JSON.
+            Soporta concurrencia mediante SemaphoreSlim.
+            </summary>
+        </member>
+        <member name="T:BankApi.Services.ILoanSimulationService">
+            <summary>
+            Servicio para calcular simulaciones de credito.
+            </summary>
+        </member>
+        <member name="M:BankApi.Services.ILoanSimulationService.Simulate(BankApi.Models.LoanSimulationRequest)">
+            <summary>
+            Ejecuta una simulacion de credito.
+            </summary>
+            <param name="request">Parametros de simulacion.</param>
+            <returns>Resultado con resumen, tabla de amortizacion y costo total.</returns>
+        </member>
+        <member name="T:BankApi.Services.LoanSimulationService">
+            <summary>
+            Implementacion de calculos para simulador de credito.
+            </summary>
+        </member>
+        <member name="M:BankApi.Services.LoanSimulationService.Simulate(BankApi.Models.LoanSimulationRequest)">
+            <inheritdoc />
+        </member>
+    </members>
+</doc>

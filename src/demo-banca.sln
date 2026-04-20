@@ -1,0 +1,38 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "code", "code", "{314C6247-30EA-3492-19B6-DF847E3B326F}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{0AB3BF05-4346-4AA6-1389-037BE0695223}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BankApi", "code\BankApi.csproj", "{0A9DBB85-BAFE-2D82-659E-9969A73A57FB}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BankApi.Tests", "tests\BankApi.Tests\BankApi.Tests.csproj", "{37A9B80F-9AA4-1265-4FB2-12ADC9578F21}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{0A9DBB85-BAFE-2D82-659E-9969A73A57FB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0A9DBB85-BAFE-2D82-659E-9969A73A57FB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0A9DBB85-BAFE-2D82-659E-9969A73A57FB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0A9DBB85-BAFE-2D82-659E-9969A73A57FB}.Release|Any CPU.Build.0 = Release|Any CPU
+		{37A9B80F-9AA4-1265-4FB2-12ADC9578F21}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{37A9B80F-9AA4-1265-4FB2-12ADC9578F21}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{37A9B80F-9AA4-1265-4FB2-12ADC9578F21}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{37A9B80F-9AA4-1265-4FB2-12ADC9578F21}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{0A9DBB85-BAFE-2D82-659E-9969A73A57FB} = {314C6247-30EA-3492-19B6-DF847E3B326F}
+		{37A9B80F-9AA4-1265-4FB2-12ADC9578F21} = {0AB3BF05-4346-4AA6-1389-037BE0695223}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {DFC9A229-AA93-45F2-9121-B4BECEC107C0}
+	EndGlobalSection
+EndGlobal
